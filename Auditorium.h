@@ -14,6 +14,8 @@ class Auditorium{
         bool auditoriumFull() const;
         int StudentReserveSeat(std::string studentID);
         bool cancelReservation(std::string studentID);
+        void displaySeating() const;
+        int availableSeatCount() const;
 };
 
 #endif
